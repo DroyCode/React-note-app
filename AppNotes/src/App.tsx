@@ -1,6 +1,12 @@
 import "./App.css";
 import AplicationTitle from "./components/AplicationTitle/ApplicactionTitle";
 import SearchInput from "./components/Searchinput/SearchInput";
+import Header from "./components/header/Header";
+import styled from "styled-components";
+
+// const AppWrapper = styled.div`
+//   width: 500px;
+// `;
 
 function App() {
   return (
@@ -11,6 +17,7 @@ function App() {
       <div>
         <SearchInput />
       </div>
+      <Header />
     </div>
   );
 }
